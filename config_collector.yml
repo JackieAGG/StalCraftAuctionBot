@@ -1,0 +1,31 @@
+mode: "collector"
+
+tracked_rarities:
+  - UNCOMMON
+  - RARE
+  - EPIC
+  - LEGENDARY
+  - EXOTIC
+
+bidding:
+  discount_threshold: 0.7
+  time_threshold_minutes: 5
+  bid_increase_percent: 10
+  delay_before_end_ms: 2000
+
+scanning:
+  refresh_interval_ms: 3000
+  pages_to_scan: 5
+  auction_window:
+    top_left: [683, 370]
+    bottom_right: [1875, 1090]
+    tab_artifacts: [1002, 511]
+    next_page: [1731, 1025]
+    scroll_area: [1492, 733]
+    refresh_button: [1791, 445]
+
+database:
+  path: "./auction_prices.db"
+
+logging:
+  level: "INFO"

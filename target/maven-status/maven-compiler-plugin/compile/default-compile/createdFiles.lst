@@ -1,0 +1,6 @@
+com\stalcraft\bot\models\AuctionItem.class
+com\stalcraft\bot\auction\AuctionMonitor.class
+com\stalcraft\bot\collector\PriceCollector.class
+com\stalcraft\bot\data\PriceDatabase.class
+com\stalcraft\bot\models\Rarity.class
+com\stalcraft\bot\StalCraftBot.class

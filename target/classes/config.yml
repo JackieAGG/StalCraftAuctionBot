@@ -1,0 +1,23 @@
+mode: "monitoring"
+
+tracked_rarities:
+  - RARE
+  - EPIC
+  - LEGENDARY
+  - EXOTIC
+
+bidding:
+  discount_threshold: 0.70
+  time_threshold_minutes: 5
+  bid_increase_percent: 10
+  delay_before_end_ms: 2000
+
+scanning:
+  refresh_interval_ms: 3000
+  pages_to_scan: 5
+
+database:
+  path: "./auction_prices.db"
+
+logging:
+  level: "INFO"
